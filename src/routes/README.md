@@ -19,3 +19,11 @@ is `src/routes/__root.tsx`.
 | `__root.tsx`             | app shell — wraps every page; preserve `<Outlet />`     |
 
 `routeTree.gen.ts` is auto-generated. Don't edit it by hand.
+
+## Routes tracked in this repository
+
+- [`__root.tsx`](__root.tsx)
+- [`index.tsx`](index.tsx)
+- [`interview.tsx`](interview.tsx)
+
+Run the root development/build scripts after changing routes so the router plugin regenerates the route tree. The convention examples above are examples, not a list of implemented pages.

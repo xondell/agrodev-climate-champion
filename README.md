@@ -100,7 +100,7 @@ AgroDev is a four-student team from Moldova combining science, sustainability, c
 ```bash
 git clone https://github.com/xondell/agrodev-climate-champion.git
 cd agrodev-climate-champion
-npm install
+npm ci
 npm run dev
 ```
 
@@ -162,3 +162,16 @@ Run `npm run lint` and `npm run build` after source changes. `npm run preview` s
 **Built in Moldova for the Oxford Saïd Global Climate Tech Challenge 2026.**
 
 </div>
+
+## Command reference for this checkout
+
+Install dependencies with `npm ci` from the repository root. The commands below are declared in the checked-in manifest.
+
+| Command | Runs |
+| --- | --- |
+| `npm run dev` | `vite dev` |
+| `npm run build` | `vite build` |
+| `npm run preview` | `vite preview` |
+| `npm run lint` | `eslint .` |
+
+No automated test script is declared in this package; build/lint commands do not replace interaction checks.
